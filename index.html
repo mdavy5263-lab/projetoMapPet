@@ -1,336 +1,401 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MapPet: ajudamos você a encontrar seu pet perdido e a resgatar animais em todo o Brasil.">
-    <title>MapPet - Ajudando você a encontrar seu amigo de quatro patas</title>
-    <link rel="icon" href="img/icone-pet.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-  </head>
-  <body>
 
-    <!-- ===== CABEÇALHO ===== -->
-    <header class="header" id="topo">
-      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <a href="index.html" class="logo" aria-label="MapPet - página inicial">
-        <img src="img/logomapapet .png" alt="MapPet" class="logo-img">
+  <meta name="description"
+    content="MapPet: ajudamos você a encontrar seu pet perdido e a resgatar animais em todo o Brasil.">
+  <title>MapPet - Ajudando você a encontrar seu amigo de quatro patas</title>
+  <link rel="icon" href="img/icone-pet.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header" id="topo">
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <a href="index.html" class="logo" aria-label="MapPet - página inicial">
+      <img src="img/logomapapet .png" alt="MapPet" class="logo-img">
+    </a>
+
+    <div class="header-links">
+      <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+      <a href="#apoie" class="link-apoie">Apoie</a>
+
+      <a href="#perfil" class="link-perfil">
+        Perfil
+        <span class="perfil-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="12" cy="8" r="3" />
+            <path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2" />
+          </svg>
+        </span>
       </a>
-
-     <div class="header-links">
-        <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
-        <a href="#apoie" class="link-apoie">Apoie</a>
-        <a href="#perfil" class="link-perfil">
-          Perfil
-          <span class="perfil-icone" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="8" r="3"/>
-              <path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/>
-            </svg>
-          </span>
-        </a>
-      </div>
-    </header> 
-
-  
-    <!-- ===== MENU LATERAL (MOBILE) ===== -->
-    <nav class="menu" id="menu" aria-label="Menu principal" hidden>
-      <a href="index.html">Início</a>
-      <a href="#perdi">Perdi meu pet</a>
-      <a href="#encontrei">Encontrei um pet</a>
-      <a href="#apoie">Apoie</a>
-      <a href="#perfil">Perfil</a>
-    </nav>
-    <div class="menu-fundo" id="menu-fundo" hidden></div>
+    </div>
+  </header>
 
 
-    <!--=====TESTE PERFIL====-->
-    <style>
-      .botao-cadastro {
+  <!-- ===== MENU LATERAL (MOBILE) ===== -->
+  <nav class="menu" id="menu" aria-label="Menu principal" hidden>
+    <a href="index.html">Início</a>
+    <a href="#perdi">Perdi meu pet</a>
+    <a href="#encontrei">Encontrei um pet</a>
+    <a href="#apoie">Apoie</a>
+    <a href="#perfil">Perfil</a>
+  </nav>
+  <div class="menu-fundo" id="menu-fundo" hidden></div>
+
+
+  <!--=====TESTE PERFIL====-->
+  <style>
+    .botao-cadastro {
       display: inline-block;
       padding: 10px 20px;
       color: white;
       cursor: pointer;
       border-radius: 5px;
-      list-style: none; 
-      }
-   </style>
+      list-style: none;
+    }
+  </style>
 
-  <details>
-    <summary class="botao-cadastro">Perfil<img src="img/btn entrar.png" alt="Perfil" class="icone-perfil"></summary>
-    <background style="background-color: rgba(0, 49, 54, 100); position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></background>
-    <form style="margin-top: 15px; border: 1px solid #ccc; padding: 15px;">
-      
-      <h3>Bem vindo a nossa família!</h3>
-      <color style="color: #33BEB6; font-weight: bold">
-      <p>Informações para contato:</p></color>
-      
-      <color style="color: #000000; font-weight: bold">
-        <p><strong>Nome: </strong></p>
-        <input type="text" placeholder="Digite seu nome completo" required><br><br>
-        
-        <p><strong>Aniversário:</strong></p>
-        <input type="date" placeholder="01/01/11" required><br><br>
-        
-        <p><strong>Endereço:</strong></p>
-        <input type="text" placeholder="Endereço completo" required><br><br>
-        
-        <p><strong>E-mail:</strong></p>
-        <input type="email" placeholder="Digite seu e-mail" required><br><br>
-        
-        <p><strong>Telefone:</strong></p>
-        <input type="text" placeholder="+55 (12) 34567-8900" required><br><br>
-
-        <form action="/enviar" method="POST">
-        <div>
-          <!-- Caixa de seleção obrigatória -->
-          <input type="checkbox" id="aceite-termos" name="termos" required>
-          
-          <label for="aceite-termos">
-            Desejo receber alertas locais de animais de estimação encontrados e perdidos</label>
-        </div>
-      </color>
-      <button type="submit" style="background-color: #33BEB6; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px;  ">Cadastrar</button>
-    </form>
-    <img src="img/imgCGcadastro.png">
-  </details>
-<!--=====TESTE PERFIL====-->
+  <!--=====TESTE PERFIL====-->
 
 
-    <!-- ===== HERO (PRIMEIRA TELA) ===== -->
-    <main class="hero">
-      <div class="hero-texto">
-        <h1>Ajudando você a encontrar seu amigo de quatro patas</h1>
-        <p class="subtitulo">Em todo o Brasil a procura e resgate dos nossos companheiros peludos</p>
+  <!-- ===== HERO (PRIMEIRA TELA) ===== -->
+  <main class="hero">
+    <div class="hero-texto">
+      <h1>Ajudando você a encontrar seu amigo de quatro patas</h1>
+      <p class="subtitulo">Em todo o Brasil a procura e resgate dos nossos companheiros peludos</p>
 
-        <div class="botoes">
-          <a href="#perdi" class="btn btn-perdi" id="perdi">Perdi meu Pet</a>
-          <a href="#encontrei" class="btn btn-encontrei" id="encontrei">Encontrei um pet </a>
-        </div>
-      </div>
-
-      <div class="hero-imagem">
-        <div class="sobreposicao">
-          <img src="img/Pegadas+mocaecao.png" alt="Mulher sorrindo abraçando um cachorro" class="imagem-base">
-          <img src="img/logo-mapet.png" alt="" class="imagem-sobre">
-        </div>
-      </div>
-      <section class="modal-cadastro">
-        <div class="caixa-modal-cadastro"></div>
-          <button type="button" id="fechar-cadastro" class="fechar-auth">
-            X
-          </button>
-          <h2>Bem vindo a nossa família!</h2>
-          <p>Informações para contato</p>
-          <br>
-          <form class="form-auth" >
-            <label for="nome-cadastro">Nome:</label>
-            <input type="text" id="nome-cadastro" placeholder="Digite seu nome" required>
-            <br><br>
-            <label for="aniversario-cadastro">Aniversário:</label>
-            <input type="date" id="aniversario-cadastro" required>
-            <br><br>
-            <label for="endereço-cadastro">Endereço:</label>
-            <input type="text" id="endereço-cadastro" placeholder="Digite seu endereço completo" required>
-            <br><br>
-            <label for="email-cadastro">E-mail:</label>
-            <input type="email" id="email-cadastro"
-            placeholder="anonimo123@gmail.com" required>
-            <br><br>
-            <label for="telefone-cadastro">Telefone:</label>
-            <input type="text" id="telefone-cadastro" placeholder="+55 (12) 34567-8900" required>
-            <br><br>
-            <input type="checkbox" id="aceite-termos" name="termos" required>
-            <label for="aceite-termos">
-                Desejo receber alertas locais de animais de estimação encontrados e perdidos</label>
-              <br><br>
-                <button type="submit" style="background-color: #33BEB6; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px;  ">CADASTRAR</button>
-          </form>
-        </div>      
-      </section>
-    </main>
-
-    <!-- ===== SOBRE ===== -->
-    <div class="Sobre-mapa">
-      <h2>Conheça o MapaPet</h2>
-      <br>
-      <p class="paragrafo-mapa">Desde 2018 ajudando tutores a encontrarem seus pequenos companheiros, o MapaPet tem como objetivo encontrar animais perdidos e abandonados e proporcionar a eles um lar digno.
-        Por meio de publicações e divulgações da nossa Instituição e comunidade podemos fazer a diferença a esses animais. Mais do que uma ONG, somos uma família em busca de transformar vidas com nosso trabalho impulsionado por cada usuário.</p>
-
-      <div class="historiaMapa">
-        <div class="sobreposicao">
-          <img src="img/Pegadas+caoegato.png" alt="cachorro ao lado de um gato" class="imagem-base">
-          <img src="img/gatocurioso.png" alt="Gato curioso" class="imagem-sobre">
-          <img src="img/logo-mapet.png" alt="" class="imagem-sobre">
-        </div>
+      <div class="botoes">
+        <a href="#perdi" class="btn btn-perdi" id="perdi">Perdi meu Pet</a>
+        <a href="#encontrei" class="btn btn-encontrei" id="encontrei">Encontrei um pet </a>
       </div>
     </div>
+
+    <div class="hero-imagem">
+      <div class="sobreposicao">
+        <img src="img/Pegadas+mocaecao.png" alt="Mulher sorrindo abraçando um cachorro" class="imagem-base">
+        <img src="img/logo-mapet.png" alt="" class="imagem-sobre">
+      </div>
+    </div>
+    <section class="modal-cadastro">
+      <div class="caixa-modal-cadastro">
+        <button type="button" id="fechar-cadastro" class="fechar-auth">
+          X
+        </button>
+        <h2 id="titulo-cadastro">
+          Bem vindo a nossa família!
+        </h2>
+        <p>
+          Informações para contato
+        </p>
+        <br>
+        <form class="form-auth">
+          <label for="nome-cadastro">Nome:</label>
+          <input type="text" id="nome-cadastro" placeholder="Digite seu nome" required>
+          <br><br>
+          <label for="aniversario-cadastro">Aniversário:</label>
+          <input type="date" id="aniversario-cadastro" required>
+          <br><br>
+          <label for="endereço-cadastro">Endereço:</label>
+          <input type="text" id="endereço-cadastro" placeholder="Digite seu endereço completo" required>
+          <br><br>
+          <label for="email-cadastro">E-mail:</label>
+          <input type="email" id="email-cadastro" placeholder="anonimo123@gmail.com" required>
+          <br><br>
+          <label for="telefone-cadastro">Telefone:</label>
+          <input type="text" id="telefone-cadastro" placeholder="+55 (12) 34567-8900" required>
+          <br><br>
+          <input type="checkbox" id="aceite-termos" name="termos" required>
+          <label for="aceite-termos">
+            Desejo receber alertas locais de animais de estimação encontrados e perdidos</label>
+          <br><br>
+          <button type="submit"
+            style="background-color: #33BEB6; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px;  ">CADASTRAR</button>
+        </form>
+      </div>
+    </section>
+    <section class="modal-anuncio">
+      <div class="caixa-modal-anuncio">
+        <button type="button" id="fechar-anuncio" class="fechar-anuncio">
+          X
+        </button>
+        <h2 id="titulo-anuncio">
+          Crie seu anúncio para buscas
+        </h2>
+        <p>
+          Insira informações do animal para começarmos a instantaneamente a espalhar o anúncio por nossa comunidade.
+        </p>
+        <form id="form2-anuncio" class="form2-anuncio">
+          <label for="situacao-anuncio">Situação</label>
+          <select name="situacao" id="situacao-anuncio">
+            <option value="selection">
+              Selecione a opção
+            </option>
+            <option value="pet">
+              Procurando pet
+            </option>
+            <option value="tutor">
+              Procurando tutor
+            </option>
+            <option value="adocao">
+              Para adoção
+            </option>
+          </select>
+
+          <label for="peculiaridade-anuncio">Peculiaridade</label>
+          <input type="text" id="peculiaridade-anuncio" placeholder="Descreva o animal" required>
+          <br>
+          <label for="idespecie">Espécie</label>
+          <select name="especie" id="idespecie">
+            <option value="dog">
+              Selecione a especie
+            </option>
+            <option value="dog">
+              Cachorro
+            </option>
+            <option value="cat">
+              Gato
+            </option>
+          </select>
+          <label class="titulo-campo">Foto do pet</label>
+
+          <label for="input-foto" class="area-upload" id="drop-area">
+            <input type="file" id="input-foto" accept="image/*" hidden>
+
+            <div class="upload-conteudo" id="upload-placeholder">
+              <!-- Ícone de câmera em SVG -->
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+              <p>Adicione uma foto do pet para identificação</p>
+            </div>
+
+            <!-- Pré-visualização da imagem escolhida -->
+            <img id="preview-foto" alt="Prévia da foto do pet" hidden>
+          </label>
+          <br><br>
+          <label for="genero-anuncio">Gênero</label>
+          <select name="genero" id="genero-anuncio">
+            <option value="selection2">
+              Selecione o genêro
+            </option>
+            <option value="macho">
+              Macho
+            </option>
+            <option value="fem">
+              Fêmea
+            </option>
+          </select>
+          <input type="checkbox" id="aceite-termos2" name="termos" required>
+          <label for="aceite-termos2">
+            Desejo receber alertas locais de animais de estimação encontrados e perdidos
+          </label>
+          <button type="submit"
+            style="background-color: #33BEB6; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px;  ">PUBLICAR</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SOBRE ===== -->
+  <div class="Sobre-mapa">
+    <h2>Conheça o MapaPet</h2>
+    <br>
+    <p class="paragrafo-mapa">Desde 2018 ajudando tutores a encontrarem seus pequenos companheiros, o MapaPet tem como
+      objetivo encontrar animais perdidos e abandonados e proporcionar a eles um lar digno.
+      Por meio de publicações e divulgações da nossa Instituição e comunidade podemos fazer a diferença a esses animais.
+      Mais do que uma ONG, somos uma família em busca de transformar vidas com nosso trabalho impulsionado por cada
+      usuário.</p>
+
+    <div class="historiaMapa">
+      <div class="sobreposicao">
+        <img src="img/Pegadas+caoegato.png" alt="cachorro ao lado de um gato" class="imagem-base">
+        <img src="img/gatocurioso.png" alt="Gato curioso" class="imagem-sobre">
+        <img src="img/logo-mapet.png" alt="" class="imagem-sobre">
+      </div>
+    </div>
+  </div>
 
 
 
   <div class="swiper carrossel">
 
-        <!-- cartões -->
-        <div class="swiper-wrapper">
-            <div class="swiper-slide">Card 1</div>
-            <div class="swiper-slide">Card 2</div>
-            <div class="swiper-slide">Card 3</div>
-            <div class="swiper-slide">Card 4</div>
-            <div class="swiper-slide">Card 5</div>
-            <div class="swiper-slide">Card 6</div>
-            <div class="swiper-slide">Card 7</div>
-            <div class="swiper-slide">Card 8</div>
-            <div class="swiper-slide">Card 9</div>
-        </div>
+    <!-- cartões -->
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">Card 1</div>
+      <div class="swiper-slide">Card 2</div>
+      <div class="swiper-slide">Card 3</div>
+      <div class="swiper-slide">Card 4</div>
+      <div class="swiper-slide">Card 5</div>
+      <div class="swiper-slide">Card 6</div>
+      <div class="swiper-slide">Card 7</div>
+      <div class="swiper-slide">Card 8</div>
+      <div class="swiper-slide">Card 9</div>
+    </div>
 
-        <!-- Navegação -->
-        <div class="navegacao">
-            <button class="anterior">←</button>
-            <div class="paginacao"></div>
-            <button class="proximo">→</button>
-        </div>
+    <!-- Navegação -->
+    <div class="navegacao">
+      <button class="anterior">←</button>
+      <div class="paginacao"></div>
+      <button class="proximo">→</button>
+    </div>
 
+  </div>
+
+
+  <!-- ===== ESTATÍSTICAS ===== -->
+  <section class="--Estatisticas">
+    <img src="img/icone tutor.png" alt="">
+    <h2>+5M</h2>
+    <p>Tutores conectados</p>
+
+    <img src="img/icone encontrados.png" alt="">
+    <h2>+8.500</h2>
+    <p>Pets encontrados</p>
+
+    <img src="img/icone recuperação.png" alt="">
+    <h2>92%</h2>
+    <p>Recuperação nas primeiras 72 horas</p>
+
+    <div>
+      <p>Publique o anúncio gratuitamente</p>
+      <p>Notificações em um raio de 30 km</p>
+
+      <p>Aumento do alcance</p>
+      <p>Ampliação da busca para 100 km após 25 horas</p>
+
+      <p>Seu animal de estimação foi encontrado</p>
+      <p>Mais de 8.000 famílias ajudadas</p>
+    </div>
+  </section>
+
+  <!-- ===== COMENTÁRIOS ===== -->
+  <section>
+    <h2>Veja a opnião dos nossos usuários e venha fazer parte dessa família!</h2>
+
+    <div class="cmt cmt-1">
+      <img src="img/Ellipse 15.png" alt="foto de um gato">
+      <h2>Ruffus</h2>
+      <h3>Maria</h3>
+      <p>São Paulo - SP</p>
+      <h3>Só tenho a agradecer! Um milhão de obrigados!!</h3>
+      <p>Reencontrado</p>
+    </div>
+
+    <div class="cmt cmt-2">
+      <img src="img/Ellipse cachorro2.png" alt="foto de um cachorro pitbull">
+      <h2>Mia</h2>
+      <h3>Samantha</h3>
+      <p>Belo Horizonte - MG</p>
+      <h3>Mia foi encontrada á 10km de casa e muito bem cuidada!! Sou muito grata ao mapapet e a todos que ajudaram esse
+        reencontro se tornar realidade!</h3>
+      <p>Reencontrado</p>
+    </div>
+
+    <div class="cmt cmt-3">
+      <img src="img/Ellipse cachorro3.png" alt="foto de um cachorro vira-lata">
+      <h2>Thor</h2>
+      <h3>Mario</h3>
+      <p>Belo Horizonte - MG</p>
+      <h3>Gratidão!! Fiz até uma doação ao site para ajudar outras pessoas a reencontrarem seus amores de quatro patas
+        assim como reencontrei o thorzinho!!</h3>
+      <p>Reencontrado</p>
+    </div>
+  </section>
+
+  <!-- ===== PATROCINADORES ===== -->
+  <section class="Patrocinadores">
+    <img src="img/mdi_charity.png" alt="">
+    <h2>Patrocinadores</h2>
+
+    <!-- TEM Q FAZER O PNG DE ALGUMAS, FAÇO DPS -->
+    <div class="patrocinadores-logos">
+      <img src="img/11-3 1.png" alt="serasa">
+      <img src="img/10-3 1.png" alt="oracle">
+      <img src="img/12-3 1.png" alt="carrefour">
+      <img src="img/2-6 1.png" alt="casas bahia">
+      <img src="img/24-2 1.png" alt="itau">
+      <img src="img/23-2 1 (1).png" alt="localiza">
+      <img src="img/Sem título 1.png" alt="proa">
+      <img src="img/33-2 1.png" alt="anbima">
+    </div>
+    <p>SEJA UM PATROCINADOR</p>
+  </section>
+
+  <!-- ===== DENÚNCIA ===== -->
+  <section class="denuncia">
+    <h3>Encontrou um animal sofrendo maus-tratos?</h3>
+    <h2>Denuncie!</h2>
+    <h3>VOCE PODE SALVAR VIDAS.
+      Animais maltratados merecem justiça, e quem os maltrata merece a prisão.</h3>
+    <h3>Ligue para o Disque-Denúncia (181).</h3>
+    <p>As denuncias serão 100% anonimas.</p>
+    <p>Lei de Crimes Ambientais (Lei nº 9.605/1998)</p>
+    <img src="img/animaismaltratadosbaesp3-removebg-preview 1.png" alt="Gato em situação de denúncia">
+  </section>
+
+  <br>
+
+
+
+  </section>
+  <!-- ===== RODAPÉ ===== -->
+
+  <footer>
+
+    <footer>
+      <img class="logo-rodape" src="img/icone-pet.png" alt="Ícone MapaPet">
+
+      <div class="redes-sociais">
+        <h3>Sigas nossas redes sociais:</h3>
+        <div class="icones">
+          <img src="img/Group.png" alt="Instagram">
+          <img src="img/proicons_tiktok.png" alt="TikTok">
+          <img src="img/ant-design_youtube-outlined (1).png" alt="YouTube">
+          <img src="img/basil_facebook-outline (1).png" alt="Facebook">
+        </div>
+      </div>
+
+      <img class="gato-rodape" src="img/streamline-memes_pop-cat-hand-drawn.png" alt="">
+
+      <div class="menu-rodape">
+        <p>Menu</p>
+        <p>Sobre nós</p>
+        <p>Divulgados</p>
+        <p>Denuncia</p>
+        <p>Patrocinadores</p>
+      </div>
+
+
+    </footer>
     </div>
 
 
-    <!-- ===== ESTATÍSTICAS ===== -->
-    <section class="--Estatisticas">
-      <img src="img/icone tutor.png" alt="">
-      <h2>+5M</h2>
-      <p>Tutores conectados</p>
 
-      <img src="img/icone encontrados.png" alt="">
-      <h2>+8.500</h2>
-      <p>Pets encontrados</p>
 
-      <img src="img/icone recuperação.png" alt="">
-      <h2>92%</h2>
-      <p>Recuperação nas primeiras 72 horas</p>
 
-      <div>
-        <p>Publique o anúncio gratuitamente</p>
-        <p>Notificações em um raio de 30 km</p>
 
-        <p>Aumento do alcance</p>
-        <p>Ampliação da busca para 100 km após 25 horas</p>
+  </footer>
+  </section>
+  <p class="copyright">Copyright © 2026 MapaPet - Todos os direitos reservados</p>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/ae60c296d8.js" crossorigin="anonymous"></script>
+  <script src="script.js" defer></script>
+</body>
 
-        <p>Seu animal de estimação foi encontrado</p>
-        <p>Mais de 8.000 famílias ajudadas</p>
-      </div>
-    </section>
-
-    <!-- ===== COMENTÁRIOS ===== -->
-    <section>
-      <h2>Veja a opnião dos nossos usuários e venha fazer parte dessa família!</h2>
-
-      <div class="cmt cmt-1">
-        <img src="img/Ellipse 15.png" alt="foto de um gato">
-        <h2>Ruffus</h2>
-        <h3>Maria</h3>
-        <p>São Paulo - SP</p>
-        <h3>Só tenho a agradecer! Um milhão de obrigados!!</h3>
-        <p>Reencontrado</p>
-      </div>
-
-      <div class="cmt cmt-2">
-        <img src="img/Ellipse cachorro2.png" alt="foto de um cachorro pitbull">
-        <h2>Mia</h2>
-        <h3>Samantha</h3>
-        <p>Belo Horizonte - MG</p>
-        <h3>Mia foi encontrada á 10km de casa e muito bem cuidada!! Sou muito grata ao mapapet e a todos que ajudaram esse reencontro se tornar realidade!</h3>
-        <p>Reencontrado</p>
-      </div>
-
-      <div class="cmt cmt-3">
-        <img src="img/Ellipse cachorro3.png" alt="foto de um cachorro vira-lata">
-        <h2>Thor</h2>
-        <h3>Mario</h3>
-        <p>Belo Horizonte - MG</p>
-        <h3>Gratidão!! Fiz até uma doação ao site para ajudar outras pessoas a reencontrarem seus amores de quatro patas assim como reencontrei o thorzinho!!</h3>
-        <p>Reencontrado</p>
-      </div>
-    </section>
-
-    <!-- ===== PATROCINADORES ===== -->
-    <section class="Patrocinadores">
-      <img src="img/mdi_charity.png" alt="">
-      <h2>Patrocinadores</h2>
-
-      <!-- TEM Q FAZER O PNG DE ALGUMAS, FAÇO DPS -->
-      <div class="patrocinadores-logos">
-        <img src="img/11-3 1.png" alt="serasa">
-        <img src="img/10-3 1.png" alt="oracle">
-        <img src="img/12-3 1.png" alt="carrefour">
-        <img src="img/2-6 1.png" alt="casas bahia">
-        <img src="img/24-2 1.png" alt="itau">
-        <img src="img/23-2 1 (1).png" alt="localiza">
-        <img src="img/Sem título 1.png" alt="proa">
-        <img src="img/33-2 1.png" alt="anbima">
-      </div>
-      <p>SEJA UM PATROCINADOR</p>
-    </section>
-
-    <!-- ===== DENÚNCIA ===== -->
-    <section class="denuncia">
-      <h3>Encontrou um animal sofrendo maus-tratos?</h3>
-      <h2>Denuncie!</h2>
-      <h3>VOCE PODE SALVAR VIDAS.
-        Animais maltratados merecem justiça, e quem os maltrata merece a prisão.</h3>
-      <h3>Ligue para o Disque-Denúncia (181).</h3>
-      <p>As denuncias serão 100% anonimas.</p>
-      <p>Lei de Crimes Ambientais (Lei nº 9.605/1998)</p>
-      <img src="img/animaismaltratadosbaesp3-removebg-preview 1.png" alt="Gato em situação de denúncia">
-    </section>
-
-    <!-- ===== RODAPÉ ===== -->
-    
-      <footer>
-
- <footer>
-  <img class="logo-rodape" src="img/icone-pet.png" alt="Ícone MapaPet">
-
-  <div class="redes-sociais">
-    <h3>Sigas nossas redes sociais:</h3>
-    <div class="icones">
-      <img src="img/Group.png" alt="Instagram">
-      <img src="img/proicons_tiktok.png" alt="TikTok">
-      <img src="img/ant-design_youtube-outlined (1).png" alt="YouTube">
-      <img src="img/basil_facebook-outline (1).png" alt="Facebook">
-    </div>
-  </div>
-
-  <img class="gato-rodape" src="img/streamline-memes_pop-cat-hand-drawn.png" alt="">
-
-  <div class="menu-rodape">
-    <p>Menu</p>
-    <p>Sobre nós</p>
-    <p>Divulgados</p>
-    <p>Denuncia</p>
-    <p>Patrocinadores</p>
-  </div>
-  
-
-</footer>
-  </div>
-
-  
-
-  
-
-  
-</footer>
-    </section>
-    <p class="copyright">Copyright © 2026 MapaPet - Todos os direitos reservados</p>
-      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://kit.fontawesome.com/ae60c296d8.js" crossorigin="anonymous"></script>
-    <script src="script.js" defer></script>
-  </body>
 </html>

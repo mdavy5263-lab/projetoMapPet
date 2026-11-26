@@ -991,3 +991,6 @@ section:has(.cmt)>h2 {
   display: none;
   
 }
+.modal-anuncio{
+  display: none;
+}
