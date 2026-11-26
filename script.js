@@ -73,4 +73,18 @@ const carrossel = new Swiper('.carrossel', {
     }
 
 });
-const botaoCadastro = document.querySelector('.btn-cadastro')
+const botaoCadastro = document.querySelector('.btn-perdi');
+const bortaoAnuncie = document.querySelector('.btn-encontrei');
+
+const modalCadastro = document.querySelector('.modal-cadastro');
+
+botaoCadastro.addEventListener('click', function(){
+  modalCadastro.style.display = 'block';
+  style.body = 'none';
+});
+
+const fecharLogin = document.querySelector('#fechar-cadastro')
+
+fecharLogin.addEventListener('click', function(){
+  modalCadastro.style.display = 'none';
+})

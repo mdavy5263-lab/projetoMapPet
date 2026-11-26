@@ -987,3 +987,7 @@ section:has(.cmt)>h2 {
     gap: 5px;
     width: auto !important;
 }
+.modal-cadastro{
+  display: none;
+  
+}
