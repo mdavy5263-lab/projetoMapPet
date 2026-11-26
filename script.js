@@ -155,3 +155,29 @@ formularioAnuncio.addEventListener('submit', function (evento) {
 });
 
 
+const inputFoto = document.getElementById('input-foto');
+    const previewFoto = document.getElementById('preview-foto');
+    const placeholder = document.getElementById('upload-placeholder');
+
+    inputFoto.addEventListener('change', function () {
+      const arquivo = this.files && this.files[0];
+      if (!arquivo) return;
+
+      // Garante que o arquivo é uma imagem
+      if (!arquivo.type.startsWith('image/')) {
+        alert('Por favor, selecione um arquivo de imagem válido.');
+        return;
+      }
+
+      const leitor = new FileReader();
+
+      leitor.onload = function (evento) {
+        previewFoto.src = evento.target.result;
+        previewFoto.hidden = false;
+        placeholder.style.display = 'none';
+      };
+
+      leitor.readAsDataURL(arquivo);
+    });
+
+
