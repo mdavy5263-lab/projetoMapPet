@@ -73,3 +73,4 @@ const carrossel = new Swiper('.carrossel', {
     }
 
 });
+const botaoCadastro = document.querySelector('.btn-cadastro')
