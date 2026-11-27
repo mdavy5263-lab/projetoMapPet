@@ -151,7 +151,7 @@ formularioAnuncio.addEventListener('submit', function (evento) {
   alert("Dados guardados com sucesso!")
   formularioAnuncio.reset();
   modalAnuncio.style.display = 'none';
-  window.location.href = 'davy.html'
+  window.location.href = 'davy.h1tml'
 });
 
 
